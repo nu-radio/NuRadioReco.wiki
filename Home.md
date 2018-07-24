@@ -9,7 +9,7 @@ the NuRadioReco software requires the following packages, so please make sure th
 * python extensions:
    * tiny db (`pip install tinydb tinydb-serialization`)
 
-   * for direct sql access:
+   * for direct sql access (requires a running installtion of mysql):
       * mysqldb (`pip install mysql-python`)
     
    * for some debug plots we need 
