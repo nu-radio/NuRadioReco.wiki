@@ -20,13 +20,13 @@ After having installed the dependencies, NuRadioReco should be added to the PYTH
 
 * for direct sql access (requires a running installtion of mysql, on MacOs: `brew install mysql-connector-c` and 
 `pip install MySQL-python`):
-      * mysqldb (`pip install mysql-python`)
+   * mysqldb (`pip install mysql-python`)
     
 * for some debug plots we need 
-      * peakutils (`pip install peakutils`)
+   * peakutils (`pip install peakutils`)
 
 * to generate the documentation from the source code
-      * sphinx (http://www.sphinx-doc.org/en/master/) (`pip install Sphinx`)
+   * sphinx (http://www.sphinx-doc.org/en/master/) (`pip install Sphinx`)
 
 * In order to use the [[Eventbrowser |Eventbrowser]] you will also need to install plot.ly (https://dash.plot.ly/installation)
 
