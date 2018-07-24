@@ -1,10 +1,10 @@
 Welcome to the NuRadioReco wiki!
 
-# Dependencies
-the NuRadioReco software requires the following packages, so please make sure that the following packages are installed and added to the python path
+# Installation and Dependencies
+The NuRadioReco software requires the following packages, so please make sure that the following packages are installed and added to the python path
 
 * radiotools (https://github.com/cg-laser/radiotools): a more generic library for handy functions used in the radio community. 
-   * the path to radiotools needs to be added to the PYTHONPATH such that radiotools can be imported via `from radiotools import ...`
+   * the path to radiotools needs to be added to the PYTHONPATH (`export PYTHONPATH=/your/path/radiotools`) such that radiotools can be imported via `from radiotools import ...`
 
 * python extensions:
    * tiny db (`pip install tinydb tinydb-serialization`)
@@ -18,6 +18,8 @@ the NuRadioReco software requires the following packages, so please make sure th
 
    * to generate the documentation from the source code
       * sphinx (http://www.sphinx-doc.org/en/master/) (`pip install Sphinx`)
+
+After having installed the dependencies, NuRadioMC should be added to the PYTHONPATH and is then directly usable.
 
 # Useful stuff
 * [[how to document the software |Documentation]]
