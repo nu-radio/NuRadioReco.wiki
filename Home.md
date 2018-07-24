@@ -21,6 +21,8 @@ The NuRadioReco software requires the following packages, so please make sure th
 
 After having installed the dependencies, NuRadioMC should be added to the PYTHONPATH and is then directly usable.
 
+In order to use the [[Eventbrowser |Eventbrowser]] you will also need to install plot.ly
+
 # Useful stuff
 * [[how to document the software |Documentation]]
 * [[Eventbrowser |Eventbrowser]]
