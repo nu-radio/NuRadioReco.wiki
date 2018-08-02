@@ -29,6 +29,9 @@ After having installed the dependencies, NuRadioReco should be added to the PYTH
    * sphinx (http://www.sphinx-doc.org/en/master/) (`pip install Sphinx`)
 
 * In order to use the [[Eventbrowser |Eventbrowser]] you will also need to install plot.ly (https://dash.plot.ly/installation)
+* to read in the ARIANNA data files
+   * _snowshovel_ (see [ARIANNA wiki](https://arianna.ps.uci.edu/mediawiki/index.php/Local_DAQ_Instructions) for install instruction)
+   * add path to snowshovel into your PYTHONPATH environment variable
 
 # Useful stuff
 * [[how to document the software |Documentation]]
