@@ -29,6 +29,7 @@ After having installed the dependencies, NuRadioReco should be added to the PYTH
    * sphinx (http://www.sphinx-doc.org/en/master/) (`pip install Sphinx`)
 
 * In order to use the [[Eventbrowser |Eventbrowser]] you will also need to install plot.ly (https://dash.plot.ly/installation)
+   * If you want to see templates in the Eventbrowser, it is useful to define an your template path in an environment variable called NURADIORECOTEMPLATES. Otherwise you have to specify this path by hand every time.
 * to read in the ARIANNA data files
    * _snowshovel_ (see [ARIANNA wiki](https://arianna.ps.uci.edu/mediawiki/index.php/Local_DAQ_Instructions) for install instruction)
    * add path to snowshovel into your PYTHONPATH environment variable
