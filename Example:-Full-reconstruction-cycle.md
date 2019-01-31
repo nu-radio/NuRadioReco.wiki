@@ -1,10 +1,10 @@
-This example shows a full reconstruction cycle for simulated CoREAS events. The full cycle consists out of event generation, event selection and event reconstruction. The full python code of this example is available (HERE). 
+This example shows a full reconstruction cycle for simulated CoREAS events. The full cycle consists of event generation, event selection and event reconstruction. The full python code of this example is available (HERE). 
 
 
 
 
 ## CoREAS reader and event writer 
-Several CoREAS reader modules are provided, reading the hdf5 simulation files of CoREAS events. The readCoREAS module is used, which will generate a number of core positions randomly distributed and determines the closest simulated station and the corresponding event object. In this way, a realistic distribution of cosmic-ray events is obtained and it allows to repeatedly use the same CoREAS simulation. 
+Several CoREAS reader modules are provided, reading the hdf5 simulation files of CoREAS events. The readCoREAS module is used, which will generate a number of core positions randomly distributed and it determines the closest simulated station and the corresponding event object. In this way, a realistic distribution of cosmic-ray events is obtained and it allows to repeatedly use the same CoREAS simulation. 
 
 ```python
 readCoREAS.begin(input_files, station_id, n_cores=10, max_distance=None)
