@@ -51,7 +51,7 @@ channelBandPassFilter.run(evt, station, det, passband=[60 * units.MHz, 400 * uni
 hardwareResponseIncorporator.run(evt, station, det)
 templateDirectionFitter.run(evt, station, det, cosmic_ray=True, channels_to_use=used_channels_fit)
 correlationDirectionFitter.run(evt, station, det, n_index=1., channel_pairs=channel_pairs)
-voltageToAnalyticEfieldConverter.run(evt, station, det, use_channels=used_channels_efield, bandpass=[80*units.MHz, 500*units.MHz], useMCdirection=False)
+voltageToAnalyticEfieldConverter.run(evt, station, det, use_channels=used_channels_efield, bandpass=[80*units.MHz, 300*units.MHz], useMCdirection=False)
 channelResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 electricFieldResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 
