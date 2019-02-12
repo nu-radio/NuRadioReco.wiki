@@ -24,7 +24,6 @@ electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=10
 efieldToVoltageConverter.run(evt, station, det)
 hardwareResponseIncorporator.run(evt, station, det, sim_to_data=True)
 channelGenericNoiseAdder.run(evt, station, det, type = "perfect_white", amplitude = 20* units.mV)
-channelBandPassFilter.run(evt, station, det, passband=[80 * units.MHz, 300 * units.MHz], filter_type='butter', order = 10)
 electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=1 * units.GHz)
 ```
 
@@ -37,6 +36,7 @@ The corresponding correlation is stored as a station parameter and is used to cu
 The corresponding code is given below: 
 ```python
 triggerSimulator.run(evt, station,det)
+channelBandPassFilter.run(evt, station, det, passband=[80 * units.MHz, 500 * units.MHz], filter_type='butter', order = 10)
 channelTemplateCorrelation.run(evt, station, det, cosmic_ray=True, channels_to_use=used_channels_fit, n_templates = 1)
 channelSignalReconstructor.run(evt,station, det)
 cosmicRayIdentifier.run(evt, station, "forced")
@@ -46,14 +46,13 @@ cosmicRayIdentifier.run(evt, station, "forced")
 An additional filter is applied to the channel traces, to get rid of the amplitudes in the small frequencies. In order to reconstruct the fully simulated and selected events, there is corrected for the ARIANNA hardware. The direction of the event is fitted and used for the reconstruction of the electric-field. The electric-field is reconstructed using the forward folding technique, which fits an analytic model of the electric-field pulse to voltage traces. The voltage- and electric-field traces are downsampled to reduce the file size. 
 
 ```python
-channelBandPassFilter.run(evt, station, det, passband=[60 * units.MHz, 400 * units.MHz], filter_type='rectangular')
+channelBandPassFilter.run(evt, station, det, passband=[60 * units.MHz,600 * units.MHz], filter_type='rectangular')
 hardwareResponseIncorporator.run(evt, station, det)
 templateDirectionFitter.run(evt, station, det, cosmic_ray=True, channels_to_use=used_channels_fit)
 correlationDirectionFitter.run(evt, station, det, n_index=1., channel_pairs=channel_pairs)
-voltageToAnalyticEfieldConverter.run(evt, station, det, use_channels=used_channels_efield, bandpass=[80*units.MHz, 300*units.MHz], useMCdirection=False)
+voltageToAnalyticEfieldConverter.run(evt, station, det, use_channels=used_channels_efield, bandpass=[80*units.MHz, 500*units.MHz], useMCdirection=False)
 channelResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 electricFieldResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 
 ```
-
 
