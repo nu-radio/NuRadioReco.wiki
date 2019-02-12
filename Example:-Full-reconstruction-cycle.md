@@ -22,7 +22,6 @@ The corresponding code is given by:
 ```python
 electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=100 * units.GHz)
 efieldToVoltageConverter.run(evt, station, det)
-channelResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 hardwareResponseIncorporator.run(evt, station, det, sim_to_data=True)
 channelGenericNoiseAdder.run(evt, station, det, type = "perfect_white", amplitude = 20* units.mV)
 channelBandPassFilter.run(evt, station, det, passband=[80 * units.MHz, 300 * units.MHz], filter_type='butter', order = 10)
