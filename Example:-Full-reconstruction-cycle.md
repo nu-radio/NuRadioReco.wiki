@@ -4,7 +4,7 @@ This example shows a full reconstruction cycle for simulated CoREAS events. The 
 
 
 ## CoREAS reader and event writer 
-Several CoREAS reader modules are provided, reading the hdf5 simulation files of CoREAS events. The readCoREAS module is used, which will generate a number of core positions randomly distributed and it determines the closest simulated station and the corresponding event object. In this way, a realistic distribution of cosmic-ray events is obtained and it allows to repeatedly use the same CoREAS simulation. 
+Several CoREAS reader modules are provided, reading the hdf5 simulation files of CoREAS events. In this example, the readCoREAS module is used, which will generate a number of core positions randomly distributed and it determines the closest simulated station and the corresponding event object. In this way, a realistic distribution of cosmic-ray events is obtained and it allows to repeatedly use the same CoREAS simulation. 
 
 ```python
 readCoREAS.begin(input_files, station_id, n_cores=10, max_distance=None)
@@ -16,18 +16,15 @@ eventWriter.run(evt)
 ```
 
 ## Event generation
-The electric-field from the CoREAS simulations is upsampled in order to improve accuracy and the voltage traces produced in each channel by the electric-field are calculated. The resulting traces are written into the channel. The phase and gain of the ARIANNA hardware are taken into account and noise is added to the voltage traces. A filter is applied to the channels and the simulated electric-field is downsampled in order to reduce file size.  
+The voltage traces produced in each channel by the electric-field are calculated and the resulting traces are written into the channel storage. To fully simulate data-like events, the phase and gain of the ARIANNA hardware are taken into account and noise is added to the voltage traces. A filter is applied to the channels and the simulated electric-field is downsampled in order to reduce file size.  
 
 The corresponding code is given by:
 ```python
-electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=100 * units.GHz)
 efieldToVoltageConverter.run(evt, station, det)
 hardwareResponseIncorporator.run(evt, station, det, sim_to_data=True)
 channelGenericNoiseAdder.run(evt, station, det, type = "perfect_white", amplitude = 20* units.mV)
 electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=1 * units.GHz)
 ```
-
-
 
 ## Event selection
 For the event selection a trigger is simulated, i.e., if a certain event is recorded by the detector. Only the events marked as triggered are selected. To distinguish signal from background noise, the voltage traces are correlated with beforehand calculated templates. Generating the templates is done by the script [calculateCRTemplate.py](https://github.com/cg-laser/ARIANNAreco/blob/master/analysis/templateGeneration/calculateCRTemplate.py).
