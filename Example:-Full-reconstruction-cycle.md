@@ -36,8 +36,9 @@ For the event selection a trigger is simulated, i.e., if a certain event is reco
 
 The corresponding code is given below: 
 ```python
-triggerSimulator.run(evt, station,det)
-channelBandPassFilter.run(evt, station, det, passband=[80 * units.MHz, 500 * units.MHz], filter_type='butter', order = 10)
+triggerSimulator.run(evt, station,det, number_concidences = 2, threshold = 100 *units.mV)
+if station.get_trigger('default_simple_threshold').has_triggered():
+   channelBandPassFilter.run(evt, station, det, passband=[80 * units.MHz, 500 * units.MHz], filter_type='butter', order = 10)
 ```
 
 ## Event reconstruction
