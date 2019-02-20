@@ -16,27 +16,24 @@ eventWriter.run(evt)
 ```
 
 ## Event generation
-The voltage traces produced in each channel by the electric-field are calculated and the resulting traces are written into the channel storage. To fully simulate data-like events, the phase and gain of the ARIANNA hardware are taken into account and noise is added to the voltage traces. A filter is applied to the channels and the simulated electric-field is downsampled in order to reduce file size.  
+From the CoREAS files, the events are selected which have a signal in the frequency band of 100 - 500 MHz, meaning an amplitude of at least 8 times the standard deviation of the noise. The voltage traces produced in each channel by the electric-field are calculated and the resulting traces are written into the channel storage. To fully simulate data-like events, the phase and gain of the ARIANNA hardware are taken into account and noise is added to the voltage traces. A filter is applied to the channels and the simulated electric-field is downsampled in order to reduce file size.  
 
 The corresponding code is given by:
 ```python
-efieldToVoltageConverter.run(evt, station, det)
-hardwareResponseIncorporator.run(evt, station, det, sim_to_data=True)
-channelGenericNoiseAdder.run(evt, station, det, type = "perfect_white", amplitude = 20* units.mV)
-electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=1 * units.GHz)
+if simulationSelector.run(evt, station.get_sim_station(), det):
+   efieldToVoltageConverter.run(evt, station, det)
+   hardwareResponseIncorporator.run(evt, station, det, sim_to_data=True)
+   channelGenericNoiseAdder.run(evt, station, det, type = "perfect_white", amplitude = 20* units.mV)
+   electricFieldResampler.run(evt, station.get_sim_station(), det, sampling_rate=1 * units.GHz)
 ```
 
 ## Event selection
-For the event selection a trigger is simulated, i.e., if a certain event is recorded by the detector. Only the events marked as triggered are selected. To distinguish signal from background noise, the voltage traces are correlated with beforehand calculated templates. Generating the templates is done by the script [calculateCRTemplate.py](https://github.com/cg-laser/ARIANNAreco/blob/master/analysis/templateGeneration/calculateCRTemplate.py).
-The corresponding correlation is stored as a station parameter and is used to cut on the events with a low correlation. Documentation for the parameter storage is given [here](https://github.com/nu-radio/NuRadioReco/wiki/Parameter-storage).
+For the event selection a trigger is simulated, i.e., if a certain event is recorded by the detector. Only the events marked as triggered are selected. The events are filtered in a frequency range of 50-800 MHz. 
 
 The corresponding code is given below: 
 ```python
 triggerSimulator.run(evt, station,det)
 channelBandPassFilter.run(evt, station, det, passband=[80 * units.MHz, 500 * units.MHz], filter_type='butter', order = 10)
-channelTemplateCorrelation.run(evt, station, det, cosmic_ray=True, channels_to_use=used_channels_fit, n_templates = 1)
-channelSignalReconstructor.run(evt,station, det)
-cosmicRayIdentifier.run(evt, station, "forced")
 ```
 
 ## Event reconstruction
@@ -52,4 +49,3 @@ channelResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 electricFieldResampler.run(evt, station, det, sampling_rate=1 * units.GHz)
 
 ```
-
