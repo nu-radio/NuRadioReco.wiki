@@ -9,5 +9,9 @@ For developers: If you add new an antenna model please add it to this list and s
 ### createLPDA_100MHz_InfFirn
 WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. The antenna is embedded in an infinite medium with an index of refraction of n = 1.3. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
 
+Last updated: 2018
+
 ### createLPDA_100MHz_InfAir
 Same as _createLPDA_100MHz_InfFirn_ but antenna embedded in infinite air (i.e. n = 1).
+
+Last updated: 2018
