@@ -36,10 +36,33 @@ Last updated: 2018
 
 ### createLPDA_100MHz_InfFirn
 WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. The antenna is embedded in an infinite medium with an index of refraction of n = 1.3. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz *assumed*
 
 Last updated: 2018
 
 ### createLPDA_100MHz_InfAir
 Same as _createLPDA_100MHz_InfFirn_ but antenna embedded in infinite air (i.e. n = 1).
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
+### createLPDA_100MHz_z1cm_InFirn_RG
+WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. lowest/largest tine 1cm above air (this is because in the simulation the geometry is inverted, the ground is air and the medium of the antenna is firn). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz *assumed*
+
+Last updated: 2018
+
+
+### createLPDA_100MHz_z1cm_InFirn_RG_inverted
+WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. lowest/smallest tine 1cm above air  (this is because in the simulation the geometry is inverted, the ground is air and the medium of the antenna is firn). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz *assumed*
 
 Last updated: 2018
