@@ -6,6 +6,34 @@ All antenna models are stored on a central data server and are downloaded automa
 
 For developers: If you add new an antenna model please add it to this list and send me (Christian) the antenna model so that I can put it on our central server. 
 
+### bicone_v8_inf_n1.0
+WIPL-D simulation of ARA Bicone antenna. This antenna has been used by ARIANNA at the South Pole. The antenna is embedded in an infinite medium with an index of refraction of n = 1.0. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
+### bicone_v8_inf_n1.32
+WIPL-D simulation of ARA Bicone antenna. This antenna has been used by ARIANNA at the South Pole. The antenna is embedded in an infinite medium with an index of refraction of n = 1.32. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
+### bicone_v8_inf_n1.4
+WIPL-D simulation of ARA Bicone antenna. This antenna has been used by ARIANNA at the South Pole. The antenna is embedded in an infinite medium with an index of refraction of n = 1.4. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
+### bicone_v8_inf_n1.78
+WIPL-D simulation of ARA Bicone antenna. This antenna has been used by ARIANNA at the South Pole. The antenna is embedded in an infinite medium with an index of refraction of n = 1.78. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
 ### createLPDA_100MHz_InfFirn
 WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. The antenna is embedded in an infinite medium with an index of refraction of n = 1.3. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
 
