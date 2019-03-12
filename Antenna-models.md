@@ -201,3 +201,51 @@ Phi range [0,360]
 Freq range [5,1000]MHz
 
 Last updated: 2018
+
+### dip7cm_hpol_infFirn
+WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. Horizontally orientated dipole antenna in infinite firn media(n=1.3 *assumed*). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [0,90]
+Phi range [0,360]
+Freq range [20,1000]MHz
+
+Last updated: 2018
+
+### dip7cm_hpol_z2m_InFirn_RG
+WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. dipole center 2m above air. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [0,90]
+Phi range [0,360]
+Freq range [20,1000]MHz
+
+Last updated: 2018
+
+### dip7cm_InfFirn
+WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. Vertically orientated dipole in infinite firn (n=1.3 *assumed*). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [100,1000]MHz
+
+Last updated: 2018
+
+### dip7cm_z260mm_InFirn_RG
+WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. dipole center 260cm above air. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [0,90]
+Phi range [0,360]
+Freq range [20,1000]MHz
+
+Last updated: 2018
+
+### dip7cm_z270mm_InFirn_RG
+WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. dipole center 270cm above air. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [0,90]
+Phi range [0,360]
+Freq range [20,1000]MHz
+
+Last updated: 2018
+
+### dip7cm_InfAir
+WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. Vertically orientated dipole in infinite air (n=1). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [=90,90]
+Phi range [0,360]
+Freq range [20,1000]MHz
+
+Last updated: 2018
