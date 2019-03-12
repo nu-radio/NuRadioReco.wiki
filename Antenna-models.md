@@ -42,11 +42,35 @@ Freq range [5,1000]MHz *assumed*
 
 Last updated: 2018
 
+### createLPDA_InfFirn_n1.4
+Same as _createLPDA_100MHz_InfFirn_ but antenna embedded in infinite firn with index of n = 1.4.
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
 ### createLPDA_100MHz_InfAir
 Same as _createLPDA_100MHz_InfFirn_ but antenna embedded in infinite air (i.e. n = 1).
 Theta range [-90,90]
 Phi range [0,360]
 Freq range [5,1000]MHz 
+
+Last updated: 2018
+
+### createLPDA_100MHz_z1cm_InAir_RG
+WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. lowest/largest tine 1cm above firn (this is because in the simulation the geometry is inverted, the ground is air and the medium of the antenna is firn). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz *assumed*
+
+Last updated: 2018
+
+### createLPDA_100MHz_z0cm_InFirn_RG
+WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. coil 0m above air; lowest tine 6.3cm from boundary. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
+Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz *assumed*
 
 Last updated: 2018
 
@@ -63,6 +87,6 @@ Last updated: 2018
 WIPL-D simulation of 100 MHz LPDA from create. This antenna is used by ARIANNA. lowest/smallest tine 1cm above air  (this is because in the simulation the geometry is inverted, the ground is air and the medium of the antenna is firn). The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
 Theta range [-90,90]
 Phi range [0,360]
-Freq range [5,1000]MHz *assumed*
+Freq range [20,1000]MHz *assumed*
 
 Last updated: 2018
