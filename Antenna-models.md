@@ -354,7 +354,7 @@ Freq range [20,1000]MHz
 
 Last updated: 2018
 
-## ARA_bicone_data+measurement_fit
+### ARA_bicone_data+measurement_fit
 
 Best fit model of NEC2+XFDTD simulation and measurement of the ARA Bicone antenna (Hpol). Antenna was put down a hole in a cube of ice of 6 m length."Sensors" were put near the edge of the cube, but not too close, and the emitted electric field at that location was obtained  and then the realized gain was calculated at n=1.78.
 Theta range [0,90]
@@ -364,7 +364,7 @@ Freq range [83.3,1050]MHz
 Last updated: 2019
 
 
-## ARA_dipole_data+measurement_fit
+### ARA_dipole_data+measurement_fit
 
 Best fit model of NEC2+XFDTD simulation and measurement of the ARA Dipole antenna (Vpol). Antenna was put down a hole in a cube of ice of 6 m length."Sensors" were put near the edge of the cube, but not too close, and the emitted electric field at that location was obtained  and then the realized gain was calculated at n=1.78.
 
