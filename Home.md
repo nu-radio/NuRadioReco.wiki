@@ -16,6 +16,11 @@ The NuRadioReco software requires the following packages, so please make sure th
    
 After having installed the dependencies, NuRadioReco should be added to the PYTHONPATH and is then directly usable.
 
+## Dependencies needed to execute examples
+
+* to read CoREAS files
+   * [h5py](https://www.h5py.org) to open hdf5 files
+
 ## Optional dependencies
 
 * for direct sql access (requires a running installtion of mysql, on MacOs: `brew install mysql-connector-c` and 
@@ -33,8 +38,7 @@ After having installed the dependencies, NuRadioReco should be added to the PYTH
 * to read in the ARIANNA data files
    * _snowshovel_ (see [ARIANNA wiki](https://arianna.ps.uci.edu/mediawiki/index.php/Local_DAQ_Instructions) for install instruction)
    * add path to snowshovel into your PYTHONPATH environment variable
-* to read CoREAS files
-   * [h5py](https://www.h5py.org) to open hdf5 files
+
 
 # Useful stuff
 * [[how to document the software |Documentation]]
