@@ -330,7 +330,7 @@ Freq range [20,1000]MHz
 
 Last updated: 2018
 
-### dip7cm_z3m_InAir_RG_NearHorizontalHD2
+### dip7cm_z3m_InAir_RG_NearHorizontalHD
 WIPL-D simulation of KU dipole 52cm long. This antenna is used by ARIANNA. dipole center 3m above air. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. 
 Theta range [0,0.5]
 Phi range [0,360]
