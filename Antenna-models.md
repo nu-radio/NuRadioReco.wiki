@@ -13,6 +13,13 @@ Freq range [5,1000]MHz
 
 Last updated: 2018
 
+### bicone_v8_inf_n1.32
+WIPL-D simulation of ARA Bicone antenna. This antenna has been used by ARIANNA at the South Pole. The antenna is embedded in an infinite medium with an index of refraction of n = 1.32. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. Theta range [-90,90]
+Phi range [0,360]
+Freq range [5,1000]MHz 
+
+Last updated: 2018
+
 ### bicone_v8_inf_n1.4
 WIPL-D simulation of ARA Bicone antenna. This antenna has been used by ARIANNA at the South Pole. The antenna is embedded in an infinite medium with an index of refraction of n = 1.4. The complex (magnitude + phase) vector effective length of both polarization components (ePhi, eTheta) is provided. Theta range [-90,90]
 Phi range [0,360]
