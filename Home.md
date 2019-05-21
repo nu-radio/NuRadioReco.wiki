@@ -11,15 +11,17 @@ The NuRadioReco software requires the following packages, so please make sure th
    * the path to radiotools needs to be added to the PYTHONPATH (`export PYTHONPATH=/your/path/radiotools`) such that radiotools can be imported via `from radiotools import ...`
 
 * python extensions:
-   * tiny db (`pip install tinydb tinydb-serialization`)
+   * tiny db (`pip install tinydb tinydb-serialization`) for handling the detector
+   * astropy (`pip install astropy`) for handling times 
+
 
    
 After having installed the dependencies, NuRadioReco should be added to the PYTHONPATH and is then directly usable.
 
 ## Dependencies needed to execute examples
 
-* to read CoREAS files
-   * [h5py](https://www.h5py.org) to open hdf5 files
+* to read simulation files (CoREAS and NuRadioMC files)
+   * [h5py](https://www.h5py.org) to open hdf5 files (`pip install h5py`)
 
 ## Optional dependencies
 
