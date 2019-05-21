@@ -5,7 +5,7 @@ The NuRadioReco software requires the following packages, so please make sure th
 
 ## Core requirements
 
-* a working installation of python, including numpy and scipy (version 2.7.10 or higher, an upgrade to python 3 is foreseen)
+* a working installation of python, including numpy, scipy, matplotlib (python version 2.7.10 or higher is needed, an upgrade to python 3 is foreseen)
 
 * radiotools (https://github.com/cg-laser/radiotools): a more generic library for handy functions used in the radio community. 
    * the path to radiotools needs to be added to the PYTHONPATH (`export PYTHONPATH=/your/path/radiotools`) such that radiotools can be imported via `from radiotools import ...`
