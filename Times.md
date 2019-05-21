@@ -6,6 +6,9 @@ As a consequence of the short trace length of the ARIANNA setup (256 samples) an
 3. To avoid rollover of the pulse, we add 128ns of zeros to the beginning and end of the trace. Steps 2) and 3) are performed by the _channelStopFilter_ module
 
 Both electric fields and channels have a _trace_start_time_ variable. The `get_times()` function will automatically add the _trace_start_time_ to the time array. 
+### Station time
+The trace_start_times are all given relative to the station_time of the station the E-field or channel belongs to. The station_time is stored in an astopy.time.Time object.
+
 ### Trace start times in channels
 Specify when the trace starts relative to the station time. Effects that change the pulse time for all frequencies equally (for example cable delays) are most often taken into account by changing the trace_start_time.
 
