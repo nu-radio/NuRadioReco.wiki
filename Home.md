@@ -12,7 +12,8 @@ The NuRadioReco software requires the following packages, so please make sure th
 
 * python extensions:
    * tiny db (`pip install tinydb tinydb-serialization`) for handling the detector
-   * astropy (`pip install astropy`) for handling times 
+   * astropy (`pip install astropy`) for handling times
+   * aenum ('pip install aenum') for enumerations (in the parameter storage)
 
 
    
