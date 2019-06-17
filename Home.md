@@ -1,6 +1,14 @@
 Welcome to the NuRadioReco wiki!
 
 # Installation and Dependencies
+The release versions of NuRadioReco including all its dependencies can be installed via pip
+```python
+pip install NuRadioReco
+```
+where you might want to append a `--user` to install it in your home directory. 
+
+# Manual installation
+
 The NuRadioReco software requires the following packages, so please make sure that the following packages are installed and added to the python path
 
 ## Core requirements
