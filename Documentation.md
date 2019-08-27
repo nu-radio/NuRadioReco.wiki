@@ -10,6 +10,7 @@ The version of the software is defined at top level init.py (standard for python
 * the version is 1.0 in increments of .1 for everything that changes physics behavior (no documentation changes, no cosmetics, etc.)
 * a tag on git should be added for every increment
 
-The file version is defined in ???
-* often the file version remains constant while the NuRadioReco version goes up. With this old files are still readable. If file version changes, it needs to be ensured that a new NuRadioReco version is made.
+The file version is defined in NuRadioRecoio.py
+* There are major versions that break backwards compatibility and minor increments for paramter changes. 
 
+Every time old files are still readable with a new NuRadioReco version. Then file version remains constant but the NuRadioReco version goes up. However, if the file version is changed, one should also make a new NuRadioReco version. 
