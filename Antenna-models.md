@@ -342,3 +342,42 @@ Phi range [0,360]
 Freq range [83.3,1050]MHz
 
 Last updated: 2019
+
+### vpol_4inch_center
+HFSS simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna is placed in the center (x, y) of the borehole. 
+An extra cubic interpolation is performed in frequencies (5 MHz step). 
+
+Theta range [0, 90]
+Phi range [0, 360]
+Freq range [0, 4200]MHz
+
+Last updated: 2020
+
+### vpol_4inch_half
+HFSS simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna is halfway displaced from the center towards phi = 0. 
+An extra cubic interpolation is performed in frequencies (5 MHz step). 
+
+Theta range [0, 90]
+Phi range [0, 360]
+Freq range [0, 4200]MHz
+
+Last updated: 2020
+
+### vpol_4inch_wall
+HFSS simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna placed against the wall towards phi = 0.
+An extra cubic interpolation is performed in frequencies (5 MHz step). 
+
+Theta range [0, 90]
+Phi range [0, 360]
+Freq range [0, 4200]MHz
+
+Last updated: 2020
+
+### RNOG_quadslot
+XFdtd simulations in for the RNOG Hpol. Simulations are done in air, frequencies are rescaled with n=1.74. An extra cubic interpolation is performed in frequencies (5 MHz step). 
+
+Theta range [-180, 180]
+Phi range [0, 360]
+Freq range [57, 574]MHz
+
+Last updated: 2020
