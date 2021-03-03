@@ -344,7 +344,7 @@ Freq range [83.3,1050]MHz
 Last updated: 2019
 
 ### RNOG_vpol_4inch_center_1.73
-HFSS simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna is placed in the center (x, y) of the borehole. 
+xF simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna is placed in the center (x, y) of the borehole. 
 An extra cubic interpolation is performed in frequencies (5 MHz step). 
 
 Theta range [0, 90]
@@ -354,7 +354,7 @@ Freq range [0, 4200]MHz
 Last updated: 2020
 
 ### RNOG_vpol_4inch_half_1.73
-HFSS simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna is halfway displaced from the center towards phi = 0. 
+xF simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna is halfway displaced from the center towards phi = 0. 
 An extra cubic interpolation is performed in frequencies (5 MHz step). 
 
 Theta range [0, 90]
@@ -364,7 +364,7 @@ Freq range [0, 4200]MHz
 Last updated: 2020
 
 ### RNOG_vpol_4inch_wall_1.73
-HFSS simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna placed against the wall towards phi = 0.
+xF simulations for the RNOG Vpol in a 5.75 inch borehole with index of refraction of ice n=1.78. The antenna placed against the wall towards phi = 0.
 An extra cubic interpolation is performed in frequencies (5 MHz step). 
 
 Theta range [0, 90]
